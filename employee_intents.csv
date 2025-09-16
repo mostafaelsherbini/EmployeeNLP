@@ -1,0 +1,31 @@
+text,intent
+add employee Ahmed developer 5000,add_employee
+please add employee Sara as manager with salary 7000,add_employee
+can you create employee Ali accountant 4500,add_employee
+insert new employee Omar tester 3500,add_employee
+register employee Mona HR 6000,add_employee
+add new staff called Karim engineer salary 8000,add_employee
+create employee Youssef sales 5500,add_employee
+hire new employee Salma designer 4000,add_employee
+add employee Amr as support with salary 3000,add_employee
+I want to add a new employee named Hossam developer 6500,add_employee
+show all employees,list_employees
+list employees,list_employees
+display all employees,list_employees
+can you show me all employees,list_employees
+give me the list of employees,list_employees
+list all staff,list_employees
+show me everyone working here,list_employees
+print all employees,list_employees
+who are the employees?,list_employees
+I want to see all employees,list_employees
+search employee with id 3,search_employee
+find employee 2,search_employee
+look for employee id 5,search_employee
+get employee 7,search_employee
+check employee number 4,search_employee
+search for employee 10,search_employee
+employee id 6 please,search_employee
+can you search employee id 8,search_employee
+show employee number 1,search_employee
+
